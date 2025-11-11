@@ -1,0 +1,19 @@
+meme_dict = {
+    "CRINGE": "Sesuatu yang sangat aneh atau memalukan",
+    "LOL": "Tanggapan umum terhadap sesuatu yang lucu",
+    "ROFL": "Tanggapan terhadap lelucon",
+    "SHEESH": "Ekspresi kekaguman atau keterkejutan terhadap sesuatu yang keren",
+    "CREEPY": "Menakutkan, tidak menyenangkan",
+    "AGGRO": "Untuk menjadi agresif/marah",
+    "67": "Ketinggian Lamelo Ball dan disebut dari Maverick Trevillian",
+    "MANGO": "Buah yang sangat populer dari lagu MANGO - LDRR",
+    "MEKANISME KHABY LAME": "Sosok Khaby Lame yang tangan berputar",
+    "IMO": "Maksudnya 'menurutku'"
+}
+
+word = input("Ketik kata yang tidak Kamu mengerti (gunakan huruf kapital semua!): ")
+
+if word in meme_dict.keys():
+    print("Penjelasan:", meme_dict[word])
+else:
+    print("Kata ini tidak ketemu")
